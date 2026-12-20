@@ -32,35 +32,9 @@ yellowRect.draw_rect()
 brownRect = Rect("brown",(700,530,90,60))
 brownRect.draw_rect()
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 while True:
     pygame.display.update()
 
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             pygame.quit()
-
-        
